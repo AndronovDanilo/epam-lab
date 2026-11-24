@@ -1,4 +1,4 @@
-﻿locals {
+locals {
   common_tags = {
     Creator = var.student_email
   }

@@ -1,4 +1,4 @@
-﻿variable "location" {
+variable "location" {
   type        = string
   description = "Azure region for resources"
   default     = "East US"

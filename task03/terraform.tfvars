@@ -1,4 +1,4 @@
-﻿location            = "East US"
+location            = "East US"
 rg_name             = "cmaz-19ssvn02-mod3-rg"
 storageaccount_name = "cmaz19ssvn02sa"
 vnet_name           = "cmaz-19ssvn02-mod3-vnet"
