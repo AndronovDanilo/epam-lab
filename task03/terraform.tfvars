@@ -1,0 +1,7 @@
+﻿location            = "East US"
+rg_name             = "cmaz-19ssvn02-mod3-rg"
+storageaccount_name = "cmaz19ssvn02sa"
+vnet_name           = "cmaz-19ssvn02-mod3-vnet"
+subnet1_name        = "frontend"
+subnet2_name        = "backend"
+student_email       = "danylo_andronov@epam.com"
