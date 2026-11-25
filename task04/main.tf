@@ -107,8 +107,8 @@ resource "azurerm_linux_virtual_machine" "vm" {
 
   source_image_reference {
     publisher = "Canonical"
-    offer     = "0001-com-ubuntu-server-jammy"
-    sku       = var.vm_os_version
+    offer     = var.vm_os_version
+    sku       = "server"
     version   = "latest"
   }
 
