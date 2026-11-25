@@ -80,3 +80,9 @@ variable "student_email" {
   type        = string
   description = "Creator tag value"
 }
+
+variable "nic_ip_configuration_name" {
+  type        = string
+  description = "Name of the NIC IP configuration"
+  default     = "internal"
+}
