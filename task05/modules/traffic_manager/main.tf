@@ -6,13 +6,16 @@ resource "azurerm_traffic_manager_profile" "this" {
 
   dns_config {
     relative_name = var.name
-    ttl           = 60
+    ttl           = 30
   }
 
   monitor_config {
-    protocol = "HTTP"
-    port     = 80
-    path     = "/"
+    protocol                     = "HTTP"
+    port                         = 80
+    path                         = "/"
+    interval_in_seconds          = 10
+    timeout_in_seconds           = 5
+    tolerated_number_of_failures = 1
   }
 }
 
