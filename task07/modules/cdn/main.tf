@@ -42,5 +42,5 @@ resource "azurerm_cdn_frontdoor_route" "this" {
   forwarding_protocol           = "HttpsOnly"
   link_to_default_domain        = true
   https_redirect_enabled        = true
-  origin_path                   = "/"
+  cdn_frontdoor_origin_path     = "/"
 }
