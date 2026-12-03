@@ -1,4 +1,4 @@
-location                  = "Norway East"
+location                  = "France Central"
 name_prefix               = "cmaz-19ssvn02-mod6"
 kv_rg_name                = "cmaz-19ssvn02-mod6-kv-rg"
 kv_name                   = "cmaz-19ssvn02-mod6-kv"
