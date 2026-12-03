@@ -45,4 +45,9 @@ resource "azurerm_mssql_firewall_rule" "allow_ip" {
   server_id        = azurerm_mssql_server.this.id
   start_ip_address = var.allowed_ip_address
   end_ip_address   = var.allowed_ip_address
+
+  depends_on = [
+    azurerm_mssql_firewall_rule.allow_azure_services,
+    azurerm_mssql_database.this,
+  ]
 }
