@@ -1,4 +1,4 @@
-﻿resource "azurerm_traffic_manager_profile" "this" {
+resource "azurerm_traffic_manager_profile" "this" {
   name                   = var.name
   resource_group_name    = var.resource_group_name
   traffic_routing_method = var.traffic_routing_method
