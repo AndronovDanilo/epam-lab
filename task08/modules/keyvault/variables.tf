@@ -1,20 +1,25 @@
 variable "name" {
-  type = string
+  type        = string
+  description = "Name of the Azure Key Vault"
 }
 
 variable "location" {
-  type = string
+  type        = string
+  description = "Azure region for the Key Vault"
 }
 
 variable "resource_group_name" {
-  type = string
+  type        = string
+  description = "Name of the resource group"
 }
 
 variable "sku_name" {
-  type = string
+  type        = string
+  description = "SKU name of the Azure Key Vault"
 }
 
 variable "tags" {
-  type    = map(string)
-  default = {}
+  type        = map(string)
+  default     = {}
+  description = "Tags to apply to the Key Vault"
 }

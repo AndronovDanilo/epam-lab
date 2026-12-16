@@ -123,7 +123,7 @@ resource "kubectl_manifest" "service" {
   depends_on = [kubectl_manifest.deployment]
 }
 
-data "kubernetes_service" "app" {
+data "kubernetes_service_v1" "app" {
   metadata {
     name = "redis-flask-app-service"
   }

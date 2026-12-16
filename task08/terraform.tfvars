@@ -1,7 +1,7 @@
 location                      = "East US"
 name_prefix                   = "cmtr-19ssvn02-mod8"
 student_email                 = "danylo_andronov@epam.com"
-git_repo_url                  = "https://github.com/<твой_юзер>/<твой_репо>.git#main:task08/application"
+git_repo_url                  = "https://github.com/AndronovDanilo/epam-lab.git#main:task08/application"
 redis_capacity                = 2
 redis_sku                     = "Basic"
 redis_sku_family              = "C"
