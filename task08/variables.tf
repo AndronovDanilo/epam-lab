@@ -21,6 +21,7 @@ variable "git_repo_url" {
 variable "git_pat" {
   type        = string
   sensitive   = true
+  default     = null
   description = "GitHub Personal Access Token"
 }
 

@@ -18,7 +18,7 @@ resource "azurerm_container_registry_task" "build_app" {
   docker_step {
     dockerfile_path      = "Dockerfile"
     context_path         = var.context_path
-    context_access_token = var.git_pat
+    context_access_token = var.git_pat != null && var.git_pat != "" ? var.git_pat : null
     image_names          = ["${var.image_name}:${var.image_tag}"]
   }
 }

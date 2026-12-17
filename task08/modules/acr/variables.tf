@@ -37,6 +37,7 @@ variable "context_path" {
 variable "git_pat" {
   type        = string
   sensitive   = true
+  default     = null
   description = "GitHub Personal Access Token for accessing the build context"
 }
 
