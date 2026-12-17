@@ -65,9 +65,10 @@ resource "azurerm_container_app" "this" {
   }
 
   ingress {
-    external_enabled = true
-    target_port      = 8080
-    transport        = "auto"
+    external_enabled           = true
+    allow_insecure_connections = true
+    target_port                = 8080
+    transport                  = "auto"
 
     traffic_weight {
       percentage      = 100
@@ -76,6 +77,8 @@ resource "azurerm_container_app" "this" {
   }
 
   template {
+    min_replicas = 1
+
     container {
       name   = var.name
       image  = "${var.acr_login_server}/${var.image_name}:${var.image_tag}"
